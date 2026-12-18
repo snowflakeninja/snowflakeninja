@@ -14,7 +14,7 @@
 ### About
 
 I'm a Computer Engineering graduate with a keen interest in 
-**Data Analytics, Data Engineering, and Python Development.**
+**Data Analytics and Data Engineering.**
 
 I enjoy understanding how things work, uncovering insights 
 within data, and translating complex problems into practical, 
